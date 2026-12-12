@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock 'Em: Behavior Tree Boxing</title>
+    <meta name="description" content="Two AI boxers driven by behavior trees, fighting it out in the browser." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23d8332a'/></svg>" />
+  </head>
+  <body>
+    <div id="stage"></div>
+
+    <header id="hud">
+      <div class="fighter red">
+        <div class="name">RED</div>
+        <div class="bar hp"><div id="hp-red"></div></div>
+        <div class="bar st"><div id="st-red"></div></div>
+      </div>
+      <div class="logo">ROCK&nbsp;'EM</div>
+      <div class="fighter blue">
+        <div class="name">BLUE</div>
+        <div class="bar hp"><div id="hp-blue"></div></div>
+        <div class="bar st"><div id="st-blue"></div></div>
+      </div>
+    </header>
+
+    <aside id="tree-red" class="tree red"></aside>
+    <aside id="tree-blue" class="tree blue"></aside>
+
+    <div id="banner" class="banner" hidden>
+      <div class="ko">K.O.!</div>
+      <div id="banner-winner"></div>
+    </div>
+
+    <nav id="controls">
+      <button id="rematch" class="primary" hidden>Rematch</button>
+      <button id="toggle-ai">Show AI</button>
+      <button id="mute">Sound: off</button>
+    </nav>
+
+    <div id="title">
+      <div class="card">
+        <h1>ROCK&nbsp;'EM</h1>
+        <p>Two AI boxers, each running a behavior tree.<br />Watch which node each one is running as they fight.</p>
+        <button id="start" class="primary">Ring the bell</button>
+        <p class="hint">Drag to orbit · scroll to zoom</p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
